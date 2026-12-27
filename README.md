@@ -28,7 +28,7 @@ I'm a data analyst passionate about helping businesses make sense of their data.
 ## 🌱 Currently Learning 
 
 - **Advanced SQL** - CTEs, Window Functions (ROW_NUMBER, RANK), CASE WHEN .
-- **Advanced DAX in Power BI** - More complex measures for sales and churn analysis.
+- **Advanced DAX in Power BI** - More complex measures for various analysis.
 
 ## 🛠️ Technical Skillset
 

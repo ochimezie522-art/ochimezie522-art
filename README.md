@@ -23,7 +23,7 @@ I'm a data analyst passionate about helping businesses make sense of their data.
 
 - **Project A:** Building an e-commerce orders analysis project in SQL 
 - **Project B:** Creating an interactive marketing dashboard in Power BI
-- **Content Creation:** Developing new tutorials on data visualization for my YouTube channel
+- **Data Education Content:** Creating new tutorials on data analysis and visualization
 
 ## 🌱 Currently Learning 
 

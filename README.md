@@ -14,14 +14,10 @@
 </p>
 
 ## 🚀 About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
-
-My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
-
-When I'm not working with data, I enjoy hiking. I love the "aha!" moment when data reveals something new and useful.
+I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights. I love building dashboards that actually get used, filtering the unimportant stuffs so teams can focus on real important problems, and creating models that help businesses plan ahead and not just react on the problem at hand. When I'm not working with data, you'll find me on social media teaching others how to use data analytics in their everyday life. It's really satisfying seeing someone have that "aha!" moment with data.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://ochimezie522-art.github.io/)
+### [🏆 My Portfolio ](https://ochimezie522-art.github.io/)
       
 ## 🔭 What I'm Currently Working On 
 
